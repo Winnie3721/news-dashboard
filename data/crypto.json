@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-11-29T17:26:13.924671+00:00",
+  "fetched_at": "2026-11-30T03:08:47.447977+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 59827,
-      "market_cap_usd": 1203702303716,
-      "total_volume_usd": 17162448029,
-      "change_24h_pct": 0.59789,
-      "change_7d_pct": -1.2489,
-      "high_24h": 60097,
+      "price_usd": 60414,
+      "market_cap_usd": 1215400051105,
+      "total_volume_usd": 25229444437,
+      "change_24h_pct": 1.81494,
+      "change_7d_pct": -0.6395,
+      "high_24h": 60870,
       "low_24h": 58319
     },
     {
@@ -19,26 +19,26 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1653.55,
-      "market_cap_usd": 202186362176,
-      "total_volume_usd": 6679908978,
-      "change_24h_pct": 0.20992,
-      "change_7d_pct": -3.0886,
-      "high_24h": 1664.41,
+      "price_usd": 1672.45,
+      "market_cap_usd": 204477471569,
+      "total_volume_usd": 8905427627,
+      "change_24h_pct": 1.68594,
+      "change_7d_pct": -2.1724,
+      "high_24h": 1674.29,
       "low_24h": 1605.39
     }
   ],
   "global": {
-    "total_market_cap_usd": 2050461984663.5547,
-    "total_volume_usd": 43741591424.83607,
-    "btc_dominance": 58.60688520035641,
-    "eth_dominance": 9.838472959882582,
-    "market_cap_change_24h_pct": -3.429651588880921,
+    "total_market_cap_usd": 2066827033003.2766,
+    "total_volume_usd": 56950212937.88831,
+    "btc_dominance": 58.73068999374937,
+    "eth_dominance": 9.874790210021239,
+    "market_cap_change_24h_pct": -2.5523555941988527,
     "active_cryptocurrencies": 21160
   },
   "fear_greed": {
-    "value": 11,
+    "value": 19,
     "label": "Extreme Fear",
-    "timestamp": "2026-11-29T00:00:00+00:00"
+    "timestamp": "2026-11-30T00:00:00+00:00"
   }
 }
