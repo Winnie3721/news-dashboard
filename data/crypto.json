@@ -1,44 +1,44 @@
 {
-  "fetched_at": "2026-12-02T17:14:59.049323+00:00",
+  "fetched_at": "2026-12-03T10:58:42.746743+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 59361,
-      "market_cap_usd": 1194236354338,
-      "total_volume_usd": 25375136331,
-      "change_24h_pct": -2.31934,
-      "change_7d_pct": 2.4383,
-      "high_24h": 60894,
-      "low_24h": 59210
+      "price_usd": 52814,
+      "market_cap_usd": 1062615856793,
+      "total_volume_usd": 54191856165,
+      "change_24h_pct": -11.24095,
+      "change_7d_pct": -13.111,
+      "high_24h": 60077,
+      "low_24h": 52392
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1662.26,
-      "market_cap_usd": 203262438949,
-      "total_volume_usd": 8676824934,
-      "change_24h_pct": -1.63101,
-      "change_7d_pct": 1.5087,
-      "high_24h": 1692.9,
-      "low_24h": 1650.72
+      "price_usd": 1519.91,
+      "market_cap_usd": 185846061039,
+      "total_volume_usd": 15476415163,
+      "change_24h_pct": -8.55729,
+      "change_7d_pct": -10.0823,
+      "high_24h": 1684.7,
+      "low_24h": 1513.99
     }
   ],
   "global": {
-    "total_market_cap_usd": 2066364861437.5232,
-    "total_volume_usd": 60907570776.72423,
-    "btc_dominance": 57.58684266619834,
-    "eth_dominance": 9.800302889691018,
-    "market_cap_change_24h_pct": -4.154265882994804,
-    "active_cryptocurrencies": 21100
+    "total_market_cap_usd": 1859735134431.3093,
+    "total_volume_usd": 111679530369.53336,
+    "btc_dominance": 56.856979142642,
+    "eth_dominance": 9.947156058336729,
+    "market_cap_change_24h_pct": -12.521562218235974,
+    "active_cryptocurrencies": 21084
   },
   "fear_greed": {
-    "value": 12,
+    "value": 13,
     "label": "Extreme Fear",
-    "timestamp": "2026-12-02T00:00:00+00:00"
+    "timestamp": "2026-12-03T00:00:00+00:00"
   }
 }
