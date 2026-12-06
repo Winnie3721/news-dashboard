@@ -1,40 +1,40 @@
 {
-  "fetched_at": "2026-12-06T02:59:02.155852+00:00",
+  "fetched_at": "2026-12-06T17:39:32.173980+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 43681,
-      "market_cap_usd": 878866136825,
-      "total_volume_usd": 77261302238,
-      "change_24h_pct": -0.44249,
-      "change_7d_pct": -26.5073,
-      "high_24h": 45275,
-      "low_24h": 41034
+      "price_usd": 46555,
+      "market_cap_usd": 936764824795,
+      "total_volume_usd": 49332089959,
+      "change_24h_pct": 4.93533,
+      "change_7d_pct": -22.1379,
+      "high_24h": 47139,
+      "low_24h": 42530
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1369.01,
-      "market_cap_usd": 167399582213,
-      "total_volume_usd": 32390312330,
-      "change_24h_pct": -0.78676,
-      "change_7d_pct": -17.6842,
-      "high_24h": 1416.17,
-      "low_24h": 1253.92
+      "price_usd": 1442.06,
+      "market_cap_usd": 176362637000,
+      "total_volume_usd": 18013207108,
+      "change_24h_pct": 6.03342,
+      "change_7d_pct": -12.5047,
+      "high_24h": 1460.65,
+      "low_24h": 1301.37
     }
   ],
   "global": {
-    "total_market_cap_usd": 1655809092156.0964,
-    "total_volume_usd": 168728674797.23468,
-    "btc_dominance": 52.92657994175494,
-    "eth_dominance": 10.08032518688199,
-    "market_cap_change_24h_pct": -1.7251461719621501,
-    "active_cryptocurrencies": 21049
+    "total_market_cap_usd": 1705956813987.9482,
+    "total_volume_usd": 105895802559.14778,
+    "btc_dominance": 54.67965781627148,
+    "eth_dominance": 10.292511310799423,
+    "market_cap_change_24h_pct": 1.662456484606381,
+    "active_cryptocurrencies": 21011
   },
   "fear_greed": {
     "value": 8,
