@@ -1,44 +1,44 @@
 {
-  "fetched_at": "2026-12-07T22:29:42.553732+00:00",
+  "fetched_at": "2026-12-08T07:27:19.266552+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 47739,
-      "market_cap_usd": 960399048928,
-      "total_volume_usd": 48809249245,
-      "change_24h_pct": 3.58996,
-      "change_7d_pct": -18.1387,
+      "price_usd": 47339,
+      "market_cap_usd": 952274184131,
+      "total_volume_usd": 43052016295,
+      "change_24h_pct": -1.56974,
+      "change_7d_pct": -21.2238,
       "high_24h": 48702,
-      "low_24h": 45781
+      "low_24h": 46159
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1452.49,
-      "market_cap_usd": 177614162557,
-      "total_volume_usd": 14445461404,
-      "change_24h_pct": 1.23935,
-      "change_7d_pct": -10.9609,
+      "price_usd": 1434.39,
+      "market_cap_usd": 175322366916,
+      "total_volume_usd": 13312656330,
+      "change_24h_pct": -3.78107,
+      "change_7d_pct": -14.3864,
       "high_24h": 1515.68,
-      "low_24h": 1417.4
+      "low_24h": 1424.56
     }
   ],
   "global": {
-    "total_market_cap_usd": 1754849474762.7903,
-    "total_volume_usd": 103141660137.77248,
-    "btc_dominance": 54.45593860371753,
-    "eth_dominance": 10.07636761419735,
-    "market_cap_change_24h_pct": -1.7276526828357082,
+    "total_market_cap_usd": 1720557642692.938,
+    "total_volume_usd": 91536586694.535,
+    "btc_dominance": 55.23483519749066,
+    "eth_dominance": 10.170240415261729,
+    "market_cap_change_24h_pct": -4.376940326951045,
     "active_cryptocurrencies": 20973
   },
   "fear_greed": {
-    "value": 6,
+    "value": 7,
     "label": "Extreme Fear",
-    "timestamp": "2026-12-07T00:00:00+00:00"
+    "timestamp": "2026-12-08T00:00:00+00:00"
   }
 }
