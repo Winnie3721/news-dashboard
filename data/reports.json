@@ -1,23 +1,29 @@
 {
-  "fetched_at": "2026-12-08T21:09:26.242748+00:00",
+  "fetched_at": "2026-12-09T06:27:51.192426+00:00",
   "items": [
+    {
+      "title": "工研院IEKCQM：AI需求延續 2027年製造業產值估增13.0%",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fME1nQl9QaGZiTmFzelZQbHZyeXVZSmJJUjNxbmJUdlR3RkpEOXVXTnl3V25YT2MxMElCZnJwUGJZNGJxdVRMTU5WU3laSGRuRXc?oc=5",
+      "published": "2026-12-09T00:04:31+00:00",
+      "source": "工研院 IEK"
+    },
     {
       "title": "Is Singapore the Next Ireland?",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jS0NPU3V3aGw4ZjhaV1B1RTI3THFNQTdjLV91R3d4Y2U2cnc5aTBELWxNM0RCREVZZUM4enpaYmxsM1p5RHMwOVZ3SjVYYzdDMVhaOFdTYlJrYkh5aUdyckZQWWZpWVRYM3c?oc=5",
-      "published": "2026-12-08T08:56:36+00:00",
+      "published": "2026-12-08T04:33:43+00:00",
       "source": "CFR"
-    },
-    {
-      "title": "AI需求延續 工研院IEKCQM：2027年製造業產值估增13.0%",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ0JIMncxdkwyUXFLaDBiUXpmV3BQTWJBNDlOUTdFbC1Ja1RKNXdJVC1OV1g3SG9kMFlVNE5zUm5VUTJfMENoeUJVSkpKYzBubkVxZkcyeGdnU3I4bE51QnQ4RFpTZEdGTktGU3dxeG52a1NuMFVHbWFEbFBMS0trQVJSV2JYejBTd082TA?oc=5",
-      "published": "2026-12-08T05:54:00+00:00",
-      "source": "工研院 IEK"
     },
     {
       "title": "Internet Freedom Under Threat: Inside the Global Surge in Shutdowns",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbXBEUU1HZkRVQW1lQTJTakJDMDRnWGJXeDQ2NmUtNUZ5a2ZCMkRRcVpjNVlZZERUaUVaNlMyYlNoXzByY0g2VXl4bjR4TFYyZllITHh6WnAyRGt6NThDNmxoVzM1RDhVZDNsdjY5cEl3czI5OFNBNmlyWXpwOExPd1BkUzFndGRnUTcxU0NBTXNISTZzRV9sLWE0WQ?oc=5",
       "published": "2026-12-07T12:00:00+00:00",
       "source": "CFR"
+    },
+    {
+      "title": "The AI Swing States: Bargaining for Power in the AI Economy",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMVAzaXFEdEw3cE55MEJqOGQtTTVYQkNTR3A2NHh3a3NzbHF5QkhVZGwwclZZYjJzT1dqSE1lRlR3MzNpUU9jejh6R1ZVRVR0eG9yQ3ZtU1lvT0xKWkR2RWFULVJfNWM3Q3lKT2dxQjYzRjZXdDFxWG0wR051LVhvNXVZRk1SREZ1aUwyMXpTWldQMW1fYnFjMFh6NHRjV3c4SEpfakdPT3BUZTNkR3VJUERGblRJV0NXbHhWOXJSTExIaWo5QjllMmtSR2FKTG91eXJiNA?oc=5",
+      "published": "2026-12-07T11:25:12+00:00",
+      "source": "Goldman Sachs"
     },
     {
       "title": "New Foresight Tools Will Transform How Strategy Gets Made",
@@ -30,6 +36,12 @@
       "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN2RvVzA4WHlKSzZDNlhtY3Zpb0twMWtON0RVeFBYVUMySmE0YUNyYVNBOG9Yb21rWjNUb3dfZkIxRzJxR0hVbVZmRTI5V3JUQk1UeTRHZXhFbjczeWs0d3RZZHBNdUdYQjVpX0l1cmFEenM1dmVTXzdCOFJoT09GXzZ0STlPTHBDdGFaWXFfTFhOVWVNRXZhemFnMFZmVm50clZqUVF5U1J6Q3FnR0pfYkd6c3pHeFh0UkxVZlRhcENVdGhhRk9fS2ttZ2MyOUpmcnEzT3ZIb1Q?oc=5",
       "published": "2026-12-07T07:49:00+00:00",
       "source": "Deloitte"
+    },
+    {
+      "title": "The new CPG growth equation: Global scale, local relevance",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdE5NaC1VOWJhRG05dXMwQkVTcnd1TzlJeDBlbW9qUkNuaTVReGhEQTBJX0dNcjl4NjhBZmpSZ3dyWDM2ajc0bm8wWTAzdXgzajhuMlY4TnJPYVAxb0RORm0xVzdqNS1mQzgwa09XaVd1SmlGNUprR19qWXdvazBvZTZQUGdvbFpEaUhMNlNORG80Q1BXMDZsdXY4TENGd3k0S2RPZ3ByTTZWeFE1ZU01a2NmY1NRX3k3UE5QYmhUZWFfeDBoVDZhbw?oc=5",
+      "published": "2026-12-07T00:00:00+00:00",
+      "source": "McKinsey"
     },
     {
       "title": "IMF Staff Reach Staff-Level Agreement on the Second and Third Reviews under Ukraine’s Extended Fund Facility Arrangement",
@@ -48,6 +60,12 @@
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
       "published": "2026-12-05T22:12:57+00:00",
       "source": "CFR"
+    },
+    {
+      "title": "Shedding light on the World Bank’s headline estimates of extreme poverty",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZm5CZGg3MXN2bjVxRDB3QUtpcWd2dnhfQ3dLWFdJcENtN1JRTkhEWk1lUkxVaUJWRzlHT2F2b1hBZGRXNUQybHdQcnVLQ3BVZzRpRW9DbF81OGc1VlUwWUpQbG8wQ2pBQng0SVJ4Umw5WXRQWDhEWmVMVlN6bmRxTGZBSm40NnRCMmJxZEh4MnRIcDJzLWZOZHZRN3ZOY2F6SnpUOVdNUQ?oc=5",
+      "published": "2026-12-04T20:13:05+00:00",
+      "source": "World Bank"
     },
     {
       "title": "Why Individual Investors Are Increasingly Seeking Out Alternative Assets",
@@ -104,6 +122,12 @@
       "source": "Goldman Sachs"
     },
     {
+      "title": "AI is raising the stakes for cybersecurity—and reshaping spending",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUEdPRXNucUFSclFYMFBlWmx2MGt6X2dIUTNjcS0td1JRcTNOMTBuUEg0U2VtN21ldjhHT2pIQTY1LTdkOWUxb0o4cDF5bmNyNWtIbkdWUnZjY01SX0x2NVlXbnd6aUNwT3Y0Tlh4S1dnb20xWVJfLXh5RzdFZ2lpaHJSN0hidGJVbXE1QUZSR0Q0YXl1dTd5eFIzbFJTRDlMeUJFaVU1QkpCUDhlZllDUHlEeHVsTnpKVkJlUGtuTWstdGhkbWhVdXFSeFhOc1l2S0pFWHJMOA?oc=5",
+      "published": "2026-12-03T16:52:08+00:00",
+      "source": "Deloitte"
+    },
+    {
       "title": "AI memory chip crunch pushes customers to brace for prolonged shortage",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOTVwZC0yMmFrb3g0RVBLZVpFTFFnRkxFeDRLd0dxYXludHRwVlFEQVF0eG1tNk9FODVPLUpzQWtvVlVPMmpwSzVPTmNSNlUzbzBFYnZQUFF4c2JlRklBb3RkNDdVNlhQTE9tbGN3UUFHcHlXb21kYTBvVThONy1mRHhGeWgxbnY0QmwwYjRJZ0lYV2EtS2gwenh2M2N6MXA0My1FSDFWSDVPZVY2UElPdjQxcGJtNGlfZGswanB2XzhrYmFwcjF4eGtXOTc?oc=5",
       "published": "2026-12-03T16:52:08+00:00",
@@ -122,22 +146,16 @@
       "source": "WEF"
     },
     {
-      "title": "AI and its Implications for Monetary Policy and Financial Stability",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU21Rd19pcHpjeW1vWWZfWkJqQ1NtazUzUlo2TlQzYWhLeWJIVmNobkx5SmpoODJqX0hGeFJYOTRJSERaU2RDekJCWWFPZjJXVG05YnZ5VVhBdDJVRXduRW54dmFvVzRtVy0tNW8tQnl4bFZLSFVibHF5bkFuMWdnNW5PeGtld1d4R2Q1Nm1pWlR1RUxQeENoSjFTSlVqa2w5TzljT2VITTNqTDlKRnpyX2J5TDlhbHRaV3Y1enU0TkNMdw?oc=5",
-      "published": "2026-12-03T05:31:46+00:00",
-      "source": "IMF"
+      "title": "Global Semiconductor Outlook 2026–30",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnk0Tmd6WTFSRFlpRWFOeVVvRXFlM1RINTZLVmJkTjlwYUVwZ0lGcGlDamROX1o2YWlCWE1aOWRqZU1iSjlZTlkyQlVXaUdXUXZ3Vi1CNE5pQlotZzlLRU9pSDNqQldERG1JUVQwSDBuUHZ6UEhKUzBVRUIyd3JFb3FzbGduU0dBenBpWk03TTJPdkpP?oc=5",
+      "published": "2026-12-03T08:00:00+00:00",
+      "source": "PwC"
     },
     {
       "title": "Winning the AI-First Banking Customer",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TNThhaXhHYjVTNTc4T0hTdWp3RUlFR3VybHlpbUpRU0wxRGszaThrVEYwd2I2d0J4RzQ1M19KaFYzNjlhVWRYTno1Z2lKcl9qYW9sQnh3Zmw0aWdMaFFkZTJiUkZjZ2FvNDBBbFhYZjNjRnpncjN3ZzBLRjdGdw?oc=5",
       "published": "2026-12-03T05:09:08+00:00",
       "source": "BCG"
-    },
-    {
-      "title": "Goldman Sachs Completes Acquisition of NEOS Investments",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU2JmbWh2WTJPS0k3UXV0UGFRWFpkcmFUQy0xa29vTG8ybnczTmd6UUh6Yk1pYW90V2V3MkdxdVYxSWdxM2tzdlVIQnBFOUhKVFNrNDNhNm9temcwR0pmRGFxYnZzVXU3ZVI2ZDA2bGpiWHIzajI3VTNqSFIyWkc1MVdRbFNmMmQ5X1RFZUlrNTV4eDZBTm1PMTJZcTZ5LUtKeWtnOUVRWVpTQzZNS3NVQXRHX04?oc=5",
-      "published": "2026-12-03T04:41:34+00:00",
-      "source": "Goldman Sachs"
     },
     {
       "title": "竹市府攜手台灣微軟、工研院 12/7智慧城市高峰對談",
@@ -170,9 +188,9 @@
       "source": "IMF"
     },
     {
-      "title": "Building a Better Balance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzY4ZmhUbDJkbjlTNG55eXQ5bTNYRGNBMV85VjVndWRPN1Brb3k1TjRMYy1fc2lVSE5fclZtNm14cmhyaVkwLVAxaUlxRXpJZ0NROHhnbmdxRFZtbFk0RWhPT1F1NFI5aHBXbFlyNWR2d2U5d1dXRm82VUpyckxxTXpQVm1ZTDdxcTdMU3hyeW9XdUk5VFByQnRmdUZqdDJH?oc=5",
-      "published": "2026-12-02T16:17:27+00:00",
+      "title": "The Lives of Central Bankers",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbG9JbTVmZnhuOGoxYm5YSmJkWlJqWFFLby1jNzg2c0xzdXhmcURFMTNOcUFUczd2TXNuM042WW8wcXRIeHJ1dHJpREFqa3I3aXJKUDlpcDVpaU10QnpncmUyLVgtNGRfbl9XVXVoSGU3MmpLTW1HSS1TaG5HTWlldWlsZUJQdHdWcURnMnFsTGpsV3NVdTg0YnFKbldaSTdXSlE?oc=5",
+      "published": "2026-12-02T16:17:29+00:00",
       "source": "IMF"
     },
     {
@@ -194,12 +212,6 @@
       "source": "TAICCA"
     },
     {
-      "title": "Analyst - ENR (Full Stack Developer) CoE",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4aEYyUF96cjB6WEttSVZnVXJEN1NLX1JxQUV5ZWdFMUVkeHVfQmxNdDV1VVJaT1lkenQweV9hbGs3S2RBWDc3TUo4UmoteFhKWlpUdjVEUDFFREFxTVBva0VPMDVLb0w5cjdmRWo1amU?oc=5",
-      "published": "2026-12-01T15:09:41+00:00",
-      "source": "Bain"
-    },
-    {
       "title": "3. Skills outlook | The Future of Jobs Report 2027",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU2w2NWNyNTI0WXlXUXVVdEdWTTFsRVJzbG1GUkQtSkR2dFNNNFdudVA3QU5jdDZsTzdhT3BrX3hGc2xPTHVITUM4OTh0aEQ2WklyZ1JKRUlkODRDMTRLUkd6U210RlItNHh3eGwtc2dTTXRuUk8wR3o0dmFGODh0eHJ6TWtIWDltX3NLWg?oc=5",
       "published": "2026-12-01T08:21:43+00:00",
@@ -212,12 +224,6 @@
       "source": "McKinsey"
     },
     {
-      "title": "China’s GDP Is Expected to Increase 4.5% in 2027 as Export Growth Remains Solid",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdE04NS0yMDFySlNwZDRFLXpBRVJTZlg2d1BzYjhGbFF5ZXJTMzJObzJ5eGdIbUFhNlctQWM2dm9PNE5ROWpEcUI3b2NIeGJIV2VoN1REbXZLTk9BdjJSbXlDSnF3cFBTZ3p3SHcyb1cxbW8zQVM4VW5nR3pvQ29FYjM3VGUtbmRHV3BzUEZvNnc3N1FJTkVva3NqalliMFhka0E?oc=5",
-      "published": "2026-11-30T08:00:00+00:00",
-      "source": "Goldman Sachs"
-    },
-    {
       "title": "Macroeconometric Forecasting and Analysis (MFA)",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQk5jM0NZUW1qeHRibG5mX1Q5WThWUFVuVXhiSlhONzlxWXVzMi0wSm1kVzNwV0JnZlVKM2dnSU03YVZSbzBxei14QXVuT0RTcDR2REhndGd6ck5HRk1UWFdLZWR0QkoxNmlieENQeG5xUjZiblgxWlBQTXI2dElKdkQtTUZQU1FLNmF0XzNDdw?oc=5",
       "published": "2026-11-28T15:32:33+00:00",
@@ -228,6 +234,12 @@
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQWVRZG93RWl6RzQweFBDdk9Ebmo4MloxSGR5MXpWSjZPLVhTZ1hxQlQ4TUQzbDBMLUVLZmVhMDh6dWRhQ3M4MnoxWEc3bW1UUVdsdXpZWXAydWhkNkpsNEFjSVlPXzdJc3BCNGVYVW5ub3pKWk9JVnpzYWtobmItVnFxMF9YQzFlXy1YWlZxcVhyQmZnUWlKQkpHRE8ySkRrZnhVRE9iRGhER3NfN2pBbmxxNC1QWlFtdDRBRnlpX01tZUpHV0xfTWQzbElIcW1CMktOdTBHUl82Zw?oc=5",
       "published": "2026-11-26T16:29:08+00:00",
       "source": "Deloitte"
+    },
+    {
+      "title": "77% of CFOs and finance leaders report unexpected agentic AI costs, but only 17% are highly concerned—Bain",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeVIyN2JJdFczQ0tKdmthanNqbGhxcUhmRk5PdFBYbXlHaG1UZUgweklES0N2SS1MUlNjSUtEazA0Vlpla2FDU00yLVh5ZXg5WEpqb25WRzdjWnQ5T2E4bjRyOVliZUdrUzFyRHlnQ3FrSWVZT3RMc3B3bjBTMXktREJMOHRGX2VaX1lkN25EMkMwOWtadDRrQWJjcGRqS0NubWJBSkZ3TnJvMnF3cUpwd2puWklPVDZtWlJ6WnE4ZmJjSE03ME16TFVFN19hWWlBZ1pudGppd0dMSkoxeXkyaHk4OHhhY2JuQnlmalJBbXZtcW5DTV9TSDlrYWt3cWg0UFE?oc=5",
+      "published": "2026-11-23T15:37:57+00:00",
+      "source": "Bain"
     },
     {
       "title": "SEC landscape, audit quality report, GHG standards, SOC 2 criteria, revenue guide, and more",
@@ -248,28 +260,34 @@
       "source": "TAICCA"
     },
     {
+      "title": "US Front Line of Healthcare 2026",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE56UVNiVmlhV2RxU1p3cnJNc21ISGVZNG52NThCV1UwdnRLWGpfNkxkejRpZ0dBTkloa19GQlU2LXlJeXE1cTdPeWd5NXR4OHJ1RkFwdG1NVXhlTjBlbGowOEdzVmhJblpOanhVRzQwZXQ0SUE?oc=5",
+      "published": "2026-11-16T19:14:59+00:00",
+      "source": "Bain"
+    },
+    {
       "title": "Finance Analyst- Global Record to Report in Gurgaon, Haryana, India | Finance at BCG",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjBDVG9KakRWZ2EyRXRXS2dfemZRLWNMc0EzcTR1Wm93QWdSY0M4Rm0zbzBNbTBKbXVlZG9jR0IzTGlfZkczLVNlNmdhVjlPclhCM1ZuWGZfZzBzMlVhNmZFZ3dZandUYnZ5blBkcTdmdWxfSlRjRWRaLV9SNDA4QnpmZHZNeU5WUE5V?oc=5",
       "published": "2026-11-16T11:33:24+00:00",
       "source": "BCG"
     },
     {
+      "title": "Global Markets Outlook: Growing Pains",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS00zdFlwaERUMWFCWHRfRjFmdzRnT3V3TThiMGhpMWNDbDIta1pIUmVleHhPVU92dm8zREhVU1lNLVd0NUJ5QzNiTEJjakxVcS0tTDhGb0R1d1JQVlQ1c3hjc2VrUnhPajcxVEl2YmE1blNPQUFncDkxSEpLREMycllUSDNscUxLQi1oSGRqWVRRMXpHSTZaX1dZZUpZUQ?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
+      "source": "Goldman Sachs"
+    },
+    {
+      "title": "The Global Economy Is Forecast to Grow 2.8% in 2027 as Oil Prices Decline",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaVN6c05ZMXB0aDFpXzBnazNkc29iejZSdmY4ZGxDYUx1bUFjUlNPVm1sRkljdUlDZnBkUnJVbFVPZU1JMkhid2xRWk1HWXlyV3ZVejBnSm1KeUJyNUgtemRvRnJuUlpDdTlxWXdXNm1QZXFKMExlNVZDOXA1VlotTGNROV82OFE4ODU5aDlZNDhSSmc4YkxGRDhZRXZlWVNGWllDQU1DMUxlc1kwR0xtQzAzMS1OLUZvRm45SHZoQ0FMbmxTVFZ0R3JKVTVQQQ?oc=5",
+      "published": "2026-11-13T08:00:00+00:00",
+      "source": "Goldman Sachs"
+    },
+    {
       "title": "The Philippine AI Maturity Report",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFNFNEZ3pDV1NqR1lWZDBZa3lDM3dRUjd1RUlDVkpzMHl2Q1hVeUNoQ3J4YnpTMHo2d0Z3UmlLN3laMUVLSXpNSFNsUGFHa1BRdE5Fd1JvRUVMYjNobFJnY3psMWY5MURVdDFRVmw0OWVKREdzMldCdDZOTTc?oc=5",
       "published": "2026-11-11T08:00:00+00:00",
       "source": "BCG"
-    },
-    {
-      "title": "Client Zero: Inside BCG’s AI Transformation",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92Wnk1UUZsNnE4amNXSkdVQnRWZ1JqZUlSZkx2OEp1VjdsZTlYdHEtX2pXTlVHSTRkMEFwa01nMVBJTENLYkZzUFkyXzh1ZEY4d1BqNV9LSWdfclpSZXN1WjJJS2Q0YWItdmFuVEdIRG9ISFVoQXBTYVgwOA?oc=5",
-      "published": "2026-11-11T08:00:00+00:00",
-      "source": "BCG"
-    },
-    {
-      "title": "Top of Mind: Is the AI Investment Cycle Durable?",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZnBZYUNxbmZNVUppUDBxQXB3QkxoRmRUQzZnWjdHOThVRFJxczEzUDdubzR4Q2U2NmN6RllxNnZZWjVrZ1pwcDRJaHdvRlBBYlI3by01WHJMM0tTUktBRTRaYl9HbHdIVWVjazBsTUpZV2xwYVE3OU9SWWRpM253RHMxRjVCOUpwZmo1UF9lV3lBRS1WOG1QODctcG01VTlJcDcyTVRNY0xMM1dxUWhvb19HUEhrdDFCOTlMX1UxWG5PdTcxaTFTcXFWZFBkR0ZlQjdfclhpS1VfMkNXWGZWdm1BUHYwNHllSkJTZW5veEVSVHlRNkFIYTl2NFA3QQ?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "source": "Goldman Sachs"
     },
     {
       "title": "Grants & Investment",
@@ -291,7 +309,7 @@
     },
     {
       "title": "工研院眺望2027產業趨勢 聚焦無人科技與臺灣自主產業布局",
-      "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNRlJZUU5RYlQ4dFhRU1BBbXI5bWREQ0Q1SmVzbV9abm9EWlR0VkxESzNSQTViOFBMTUxvTUx0Uk9lX0tQV0dkc0hUS2EyOTQ1YTV5bWRtZl93dFEwandBcXpMb3M3eWlDYVFfUlYwcHREVGloWlEzX2Z0cjl4c2F2VGpVcE44cElpMXM3ZWxnSHJIQWZEcmVaS2x2LWF0U3RCa2dGQS1qVDFqX2pCbEJXOHJJOW45d3VaM1Fwa3hqWXZ4SUVwYlRMcUpqVWM0UW1XVlNtcktLci03WE9fYk92Y25pLTNMVTduMXlzd1VwTnNmMWRFOC1yMzczSFZWMENnSGRDNmk3NWVfc2FoUVozdDlfTUdVMm00SlNIMkRtbmtqVWVNVzN0QW1EbFhzM09Uel9jY1hmVGJISHlUZUVtbzhpY3ZqeUdNemlRQnFDUkRWUzF4OWMwZDZLTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOZFJJbW1XdHJ5ZnhEV0xvWXJfNnJuc1NTekR0VjlVeC1rUVRydHJ0MWhrdGFaVGQ2cUVUby0wMkUtVU96TVloMHd4bi1DMFNId2F0c0VQekRRdkZnTU5QYzh4YTJuVzRKbzBvOXREV2dERnR1ajR6ZGsxYnUxbDA0Z0ZUZHVFcTVDM01LSFVMMHVaYXRSMUVaSi1jXzdGVHZIZGR0S2NyUlo4QXdnOERLU3VPZW9LVlRJU2d0NUItZS1CZENDdEdFeXdGZFdLN0cxU1N1aVhEeW5VcUpUODhRRE13U1FkNU14SzJNdS1EUUd5bHgxRWNWUl9ZUXI2bHFLeEdmQlRCajE0Q3Mwd1prVjM2MFRiX2x5UXlRb2hsM0JxbmxZSXNCOTJ2MkpCdXdkOXpScG9lUW94a3h2dGs3SVVyZTAzcG0wU1hoUnZFemR2XzJRYjFrcQ?oc=5",
       "published": "2026-11-06T08:00:00+00:00",
       "source": "工研院 IEK"
     },
@@ -326,22 +344,10 @@
       "source": "工研院 IEK"
     },
     {
-      "title": "工研院無人科技導入實際應用場域 產業發展將面臨三大關鍵",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPaTh2NTF4enF4T2d3TXpybTlIR2JRV0tDRWd3RGhxaVp2NHpVMmFMVUhhdkhyaTBDRFc1RkFKWWstNllkSExHSm9OaXhJeVE3WmdtcGVwVmlfUdIBX0FVX3lxTE1NblN2Q1dHUWFNeUU2NVJiQS1xNEZXbjE2dmhwc3NiU3ZfOGNJbHNTRndCdUE3UlFjM1hMdmFDaU5jZzlyY00tSnE3N3Qzbm5yYmNfdXdVTEZIMVBSUVc0?oc=5",
-      "published": "2026-10-28T07:00:00+00:00",
-      "source": "工研院 IEK"
-    },
-    {
       "title": "下世代通訊突圍！工研院拆解 2027 關鍵字 AI-RAN、矽光子與太空算力",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBteVdYV0FyTkFNTUZhRkt4a1M2Z09qYjFEN0hGTjBZbnFPdlVVQWFIQlJiS1E4Q1ExTTBHU0prVVg5d0d1cFgwX1BrMnJBcEU?oc=5",
       "published": "2026-10-28T07:00:00+00:00",
       "source": "工研院 IEK"
-    },
-    {
-      "title": "Associate, Reporting and Analytics",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xY293OTJpb3ZTVWJWc19xaXpOR1gwcG9JME5rN2lUamMzSUNPc3MwNXBaLWNsS3VaMFAxT0E1SnFuR3BHZUVHNUxXTFdiQl9VNXBMSFB1X2RrOW9NTU5wS1NXcTZnNVFxQzdYZ052M0o?oc=5",
-      "published": "2026-10-24T09:56:37+00:00",
-      "source": "Bain"
     },
     {
       "title": "Future of Jobs 2025: Jobs Outlook",
@@ -362,10 +368,10 @@
       "source": "IMF"
     },
     {
-      "title": "Alumni Relations: Advancing our people mission",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMEtsUkFBejFZRVo2VTFONFNiT3Z6VjZhTlZ3ZFpQMjVqX0gzc29WVWxxQ2VzaFFPZDBfX3BUUGs0V3F0OURPd1A3bDVuV1RWWDlhLVhONE5BYXh1VTQ2X2QyYnh5OHdqQk8zakFKMGtqb0xnTUdKM09HSWJpQlBiYjYxYWo5OWlWR2VUN0VuOTgxdmFFWkdNa1hvdkhtVHZpSWgwcS1iWTlVLTQ?oc=5",
-      "published": "2026-10-01T07:00:00+00:00",
-      "source": "McKinsey"
+      "title": "Resilience, Risk, and Transformation",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb201ZDV4ZnJ5Nk00VTVFRnk2NlN3cjk1SnphQnh4aWhkb21HbDRNWTgyZW4wd2NmM1JjZTA3cDlGcmlUd1JBRHUwbG5aSE85NUNrcUJNMGZGRWdhdGhpQTRQVDhiOS0yam1LRlVpeUI4SmxnTjgtdE1rTmZVTzFpNGpiNHEyeFZQQW5vd1hpalplRDFTS3FCVW9FNEtHVkdPQVFzMEdCb0o?oc=5",
+      "published": "2026-10-13T07:00:00+00:00",
+      "source": "IMF"
     },
     {
       "title": "The Formula for Agentic AI Value",
@@ -380,6 +386,12 @@
       "source": "PwC"
     },
     {
+      "title": "盼帶動運動產業發展 工研院高爾夫球一體機榮獲2026 WITSA全球AI數據大獎",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5ZW1RYUFYd0pMMDB3ZTJsSVo2T0kxYW5fWTdUdlZBMW1SQVFsaU1IWVFQNmM0MHBBd1JxZ3RfeUNYWE1QSUNzTV9YN1hJWDFW0gFWQVVfeXFMUHlEWW5VRHZJbmR5TUhvUjFOSTdrLTFWZzRHZkpCVkgxZHFrRUdzWVVrVERBN2dDMy1kWlA0Zl9DVU9RTFp6LTlvMjM3cWVmMDNnWjN5dUE?oc=5",
+      "published": "2026-09-02T07:00:00+00:00",
+      "source": "工研院 IEK"
+    },
+    {
       "title": "The state of AI in 2026: On the road to ROI",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkNzT2lMcURPYXQxQmh0azdzbjVrNFktNzZFLTZacnFlR2xZYXczRnI4MHh2amsya2xOOEh1QURSbFUxU0ZUWGQ5WE5kVHJtbEFJb0NOdTNVUVhPeC1iVVJOZk1VbXpwLVBuYzVod0tMVmlYbVdzNjgwcF83MTVJTWNvVFRaZw?oc=5",
       "published": "2026-08-25T07:00:00+00:00",
@@ -392,12 +404,6 @@
       "source": "工研院 IEK"
     },
     {
-      "title": "Associate - Financial Services",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xb3gzS3NJSks2WFNoeHdtVUFJWTJQMFhKWlEtVHBvQ2pDRDhBMzVjaUdvNm5INEVNMFp3Z2owQ3JtWk1jeTlDZzVyaDNfSHhuM0N0V0ItMlpDWTdJa1FNM0VENV90UXNnbEwwd1pjSkw?oc=5",
-      "published": "2026-07-12T02:46:48+00:00",
-      "source": "Bain"
-    },
-    {
       "title": "Associate - Full Stack Developer(PEG)",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HS0YxaUl3QjdTbktVTUZHNEMtbjI5ZHQ5bmN4NVJDU1c3ckR6LTNpZ3hOdzRCMFQ0dWZCQ3hoTWhuUExHODgxNjhKNE1qWnM4aDBlTm1oMHVqR3NhZXdFMTE4MlRrdkc2VWZTN2NTTk4?oc=5",
       "published": "2026-07-06T08:25:20+00:00",
@@ -408,6 +414,18 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5paTU3bXNaV2t3blY2WDRiRy02aHJCb2ZUX25iSmFuemhQOS1IQURydUN4RS1icTUyN1BieE54WmFYVm5fZ2ExLThubUs5dThG?oc=5",
       "published": "2026-06-30T07:00:00+00:00",
       "source": "資策會 MIC"
+    },
+    {
+      "title": "Top 10 Emerging Technologies of 2026",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaS041a0kzTEdyUExLcXd6WmpyV05DdldvU3MxU1FYVm1iWDhLTGQ2d2xmTURVNTVSWEU3Z1hwZFFBS05xcFdkbDMxNlNra2JCQ3hMQlhoTllDd1pGY2p3NWNrWHpLUEF4a2d3YnJqQnhVTTVoamxNaWdEeV9Gdw?oc=5",
+      "published": "2026-06-23T07:00:00+00:00",
+      "source": "WEF"
+    },
+    {
+      "title": "State of the Consumer 2026: When tech acceleration and cost pressures collide",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbmgxNmF5TjA0LUU5Yi1nekhZVnRwTWwtSG5yMzZjOTM5VjRJdVpQNGVGQVZBekdZdUh2dFN5SDZRUmFVYWxBbW5DTEZuQVpGVUowc0loOHJEMlRfLXVZOTdjVnkxUmk4WDdnUzJPeF9zQ2FFOTRyb29paEFaMzNFYkhhQ1NlTzJ0UnVPMUVlcU1wZnF0?oc=5",
+      "published": "2026-06-22T07:00:00+00:00",
+      "source": "McKinsey"
     },
     {
       "title": "AI Jobs Barometer",
@@ -434,10 +452,22 @@
       "source": "Deloitte"
     },
     {
+      "title": "Experience the WBG Pioneers Program",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zRDFZTDBLTlI1TVBxVk42NnA4QUQ3V1RUVmpaNVFxZThLcTMtdV9EZWhVeXFlSU81M28wcWhPcmtoR3AxTTBqd19oVmRYM2t4R05NZGdyeXhZdjNidWFRNzdHdUVhd3ZheFVlV2VMV1djbWZmMFhKQQ?oc=5",
+      "published": "2026-04-17T10:22:26+00:00",
+      "source": "World Bank"
+    },
+    {
       "title": "World Economic Outlook, April 2026; Global Economy in the Shadow of War; April 14, 2026",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeS10VDBjU2JGVy1KTjlJTUYxZWdrM2J1WVE0cG5ENVh3R09SYVVEeDlhX0FMT0k3eXpXTXNCbTBlejVlbXpId2pYOWtOY0d5LWFVWVpsYkVGbmwxamg1dURaVzNLcUtxdEJsel9yUzJFdnRFX1JJaEMxSkRUUHFySjJNNWk?oc=5",
       "published": "2026-04-08T07:00:00+00:00",
       "source": "IMF"
+    },
+    {
+      "title": "U.S.-China Relations",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMkttSzJXelRnTHBjYy03aDNEd2tKTTFrV3JRb203amtVSjlvZE1xR204ZlFyVlNTaGpJVnFyZ1JGTGo0dWt6QmMyX2hfa0U1ZWhENW5GUHZmdDg?oc=5",
+      "published": "2026-03-31T17:20:08+00:00",
+      "source": "CFR"
     },
     {
       "title": "The State of Organizations 2026: Three tectonic forces that are reshaping organizations",
@@ -476,18 +506,6 @@
       "source": "BCG"
     },
     {
-      "title": "Jobs and the Future of Work",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZQWgyaHdNbFdqSjNIYkRqZlJGY3ZMd00wODUyUFJhYmhlUERkSU5WVXhqM1RwNjVuaHBZNVhub082bzVIekNjbjF3MDVzZ0tBU0s3WlJOQVliUkdYLVNkdWpUSXdUVVhvQ0VF?oc=5",
-      "published": "2025-11-18T04:43:54+00:00",
-      "source": "WEF"
-    },
-    {
-      "title": "The state of AI in 2025: Agents, innovation, and transformation",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVByZFVsWjhSc1hxenQ2RXlzNG9Qc3Q2bGFnbFpPZzZuWERkVWFuelc4bnVfOGtSMXVFX2cyVlBzOWxSNU1heXVMRDZVQ25ZeWRLd0hhLUptckM3WVZYazRIeVFYQm9rSHhrYURDcml6RS1uVmtialdNa3FVTUVZUENCWU5PRWVZc18zNg?oc=5",
-      "published": "2025-11-05T08:00:00+00:00",
-      "source": "McKinsey"
-    },
-    {
       "title": "Data Explorer",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uRmNvSVRtejExQmswREJiNG4wdXNJUDBMMF9keklibVJKSW1BS1phMHc5VDhqQ1dCNUNZM3lrcVFxQXZNX3VlSXBDTzlVdjBnejhtcld3elVrdXdObUlyMzAybTYyVHRzWndYRFk0N1NhNEVDT1E?oc=5",
       "published": "2025-10-14T17:03:41+00:00",
@@ -506,12 +524,6 @@
       "source": "BCG"
     },
     {
-      "title": "Chapter 14 — The Auditor’s Report",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMUZwRGhnaTFzS0xqbHJPTjVfWGNJRDhzeHB0OVBBbnprMXhlVkkxWEU5V3gtYmViUmwxNGdRRWJYV05aLU5Rb2p5SW56b3JGYjFZelFSLUdDeWxuaEJBYzFDak00T3RCLUtxaHNscTRLemtEX0FNeXJNNzRrcl9waG9rWnhiY1VjQXZiSnRDM1psZkR1YU5NVmtKN0xUbllC?oc=5",
-      "published": "2025-08-01T07:00:00+00:00",
-      "source": "PwC"
-    },
-    {
       "title": "2020 創意內容大會–台北內容交易會參展說明會",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vUF9sUW5QeXNqVlNuRDNzSC1wUHQ5QUp5ZmlfQkFqYkZsR0dPaU1uWlJVRDJ6Nk1vZkh4OC1NNlVYLXdJYzZ6TDRhc04tM19YNXhubURZUXNlRVdzVWxVV1pnWFBiMk8x?oc=5",
       "published": "2025-06-29T19:18:31+00:00",
@@ -522,6 +534,12 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeWxqdmYzaDY0emhhUnFZUnB3N0hRNk9haV9kOVZRYjRvakhWVVllYUtkM2Z1cU9UbHEzOVdrYzhXTWplbnpSaDkyVzRxS2FRQWUxYXQtaGQ4VlJTWUw2dXFCZ1ZmRXlWSDNsbzFPTGVBTFJjcG11OExRWVpfX3BCeFpoZm9uZm5NUVJHaDI3eG1jNGhRbG5xNDVzZHFHWU9WdDdra1E1VHhHRHc?oc=5",
       "published": "2025-06-28T03:41:32+00:00",
       "source": "Goldman Sachs"
+    },
+    {
+      "title": "與韓國釜山亞洲電影學院製片人面對面！大師講堂歡迎免費報名 | TAICCA 文化內容策進院",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Jbmg5TnJSal9lUGN4UEl3dWM5OXBrYnhLNE96RXdndGRjdUUzZUJZcTEtY3Y1THp0d1ZfUEZVUUJNX0lIYmk1MEUweV9nMVkzVThJZTROYmdXLURJejJVTVJpRUttTW1aSXc?oc=5",
+      "published": "2025-06-23T10:09:28+00:00",
+      "source": "TAICCA"
     },
     {
       "title": "Superagency in the workplace: Empowering people to unlock AI’s full potential",
@@ -554,28 +572,10 @@
       "source": "Goldman Sachs"
     },
     {
-      "title": "Above and below water drones market",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95emYyZ1BQNkRhY0ZPbVVyODNILS02VGlYS0NrZFd1NmxQZGdnR3NGVDJBTlM3bHZfYXJTY3IzWF9RUHRYX1NUOHdwV0VMTE4xYy1NNVlTaFd3TFJwZ2lpMEVabXpjNzFJZWlCMk9LV3dlNENPWC1EUGZn?oc=5",
-      "published": "2024-04-24T04:53:24+00:00",
-      "source": "PwC"
-    },
-    {
       "title": "韓國音樂劇觀眾口味養成記",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BeWpvUENLQnlfNFFpTFJhQ2piNjR5Rk11cU9XdTFuMkFzRG1MWm9zbGJtdHRjaTNrTmNhSVlMZll6aXV3WnJ1TEF3WlhZODlvU0EzRzc2RnI0QVdxZmc?oc=5",
       "published": "2024-03-31T07:00:00+00:00",
       "source": "TAICCA"
-    },
-    {
-      "title": "【外送大調查】外送市場邁向M型化71%網友使用、訂閱成長5% 兩大龍頭差距擴大16% 市場經營策略出現定位區隔",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EZzR5OEhfRVZVNkc5YzlScV9HWDBXdDJoQVladGNWazZyMUFlMHJJeFB0SWlpS2I0YmVadFVIa0s2UkVIWDRLb3VfYmVtdVU3?oc=5",
-      "published": "2024-02-22T08:00:00+00:00",
-      "source": "資策會 MIC"
-    },
-    {
-      "title": "Turning the Corner, time to move from reforms to results",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMmh0NWJDdkdkcUJ2US1VdHZZeXRsbDM4QkpabjJQOU96SDg4Vm5WRjZkVU5ITTZQN1BhcDFuM1JXS3RkRDJBYTB6YjdmQkY3aEQwNzZYWTBVNkhpVVdPSFZiVmxidWZoOGUyMTg5X0UtQ2VKT0VHZlFwZzQwX0MyTDRtWU5mTGtMVXJuczRqX2Q0ekNMa05fUlZfdHZnUkZ0WnV0WUEydDZLMzJwQ3FMVTZJV00?oc=5",
-      "published": "2023-12-13T08:00:00+00:00",
-      "source": "World Bank"
     },
     {
       "title": "Associate Consultant Internship",
@@ -584,22 +584,16 @@
       "source": "Bain"
     },
     {
+      "title": "Where We Work",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oOEU4MDRZcW5xdE9EVEQtRFViclpQdFVSQ05jcHVBTzNla0VtcVFyUTBrVF9FSFQwZ29xZUkxVkl6R21kbDdPRXNJWmttZXBpSWQ4cWdub05MOWVTY2FKWWQxa01KMG8?oc=5",
+      "published": "2023-05-31T11:33:23+00:00",
+      "source": "Bain"
+    },
+    {
       "title": "TAIWAN FILM AND AUDIOVISUAL INSTITUTE",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsM2FSc2Rwd2ZTMnJGUmhzUzhxZGdjTERtVWx2dFcwbWZLSjdGQnA0M2QyX1JJcl9lNnh5MXgtekhyQzd1ZnY3SjZHMUE0ZTI1N0M3UlVoREhpV3BpNU9mWENlSXIyNFB0VUk1X240UzNLNEc5NFR5T3dKOG82UQ?oc=5",
       "published": "2023-04-22T18:04:59+00:00",
       "source": "TAICCA"
-    },
-    {
-      "title": "World Bank Scholarships Program - JJ/WBGSP",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ieFo2OFR6SWEwV0ZveDhEd05VRFFDcjVZTjlSeWIzMjZMNFBLOXItVWJVRXdPcXNFbTRQbS1VNTdHRUZJUEZ0NnBpMFNRWUduNXItRmhiLUJDaEJSSUVkUWlTRm5JV3RoQ2w4?oc=5",
-      "published": "2023-03-24T14:24:45+00:00",
-      "source": "World Bank"
-    },
-    {
-      "title": "TMT Predictions 2027: AI’s growth is introducing new pressures for the industry",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUJlUEp1UGNPdFhqZTA2bS10Xy1kam52RkM4Ri1pLTZnUzFaVXE1S2x1TC1HaFJKR1p1eGZXRE0yelBsVGNBb2Y5UjJkY0tUMXp0TEVYM3BFRWp1M2t6eFkwNmdub3piLVBXXzZJSGliclZ4a2ZkclA3dkI0WnZkNk9XQlUtQVoxYW1obW5YRkRKazZpQi1xNzd4bkFTUzJGVlFyUkJKZ1Y?oc=5",
-      "published": "2022-12-21T13:42:03+00:00",
-      "source": "Deloitte"
     },
     {
       "title": "The value of getting personalization right—or wrong—is multiplying",
@@ -612,6 +606,12 @@
       "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nNUJzTTdnbjF5VWhCN25wbHVkOHJ2RlFGZGVhTmZ5WkVIeG9pN2pOM05aQUMtSWN3LTA1ODRxRmpRNWxLd0NRR25R?oc=5",
       "published": "2021-10-25T10:08:13+00:00",
       "source": "Deloitte"
+    },
+    {
+      "title": "Business Transformation",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OU2V6Vlh6QWgxZ29kOTFXT3BwZ1dCeXB6NUF6b1JtOUx1WC1yOU50NFpSVWc0QWEzU3V1MUN1SVctY1RIdWtfVFlMb0tEbmVhNFJiRk90WVYyeTMwblJaMnBTQWhGMDQycGJUM3JLak82cHM?oc=5",
+      "published": "2020-11-04T19:51:46+00:00",
+      "source": "BCG"
     },
     {
       "title": "Audit, Consulting, Financial, Risk Management, Tax Services",
@@ -630,6 +630,12 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zZmpWb1VfNjJXUXk0ajJqUnUzN09mWWFsRnBoS0lSd3I2NlhqMFk0a19DWGlsZFFxV0VKdC1hcnFhRXUwUWtNalJTWU9XTndHdkxMMFB3?oc=5",
       "published": "2018-08-08T22:29:40+00:00",
       "source": "Bain"
+    },
+    {
+      "title": "Insights & Research",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5saDNYUm9JVlMzSzNNdHU4VkZndzZhLTNjSXhHbFNBS0t2eVFGOTl2cDloOVBVWXMtWGpWTmJRcGhQQVVqQWRZU3ByTTJGWDQ?oc=5",
+      "published": "2018-01-09T14:48:13+00:00",
+      "source": "PwC"
     },
     {
       "title": "World Economic Outlook (October 2026) - GDP, current prices",
@@ -722,16 +728,16 @@
       "source": "World Bank"
     },
     {
+      "title": "MIC AISP 洞察，指引走向卓越之路",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBQQzMtbkhfVGV3Q2l4eTJSM2VUSHQtRWRRWVd1bGtUc0s1b1NlN1MtMUw0UE11eTEwZ1htZjRwbnI?oc=5",
+      "published": "2010-04-30T15:59:35+00:00",
+      "source": "資策會 MIC"
+    },
+    {
       "title": "World Economic Forum",
       "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9nSnRiYkxtdFllcko3TmtfWlpRX0RRQlRuYzBDWTBjMks5cVVmNy1nSG1HdTlLVkxBOVZHNQ?oc=5",
       "published": "2010-04-16T20:26:39+00:00",
       "source": "WEF"
-    },
-    {
-      "title": "Council on Foreign Relations",
-      "link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE9HWFNsbk1XSjdaRWZ6UlRTdzUyV2JBRHdpeGUwTjZCMGZ1b1liTldFcFJLZ21mbDQ?oc=5",
-      "published": "2006-10-11T06:27:30+00:00",
-      "source": "CFR"
     },
     {
       "title": "Strategic Management Consulting | Boston Consulting Group",
@@ -741,18 +747,18 @@
     }
   ],
   "totals_by_source": {
-    "CFR": 10,
     "工研院 IEK": 10,
+    "CFR": 10,
+    "Goldman Sachs": 10,
     "BCG": 10,
     "Deloitte": 10,
-    "IMF": 10,
-    "Goldman Sachs": 10,
-    "TAICCA": 9,
-    "WEF": 10,
-    "World Bank": 10,
-    "Bain": 10,
     "McKinsey": 10,
+    "IMF": 10,
+    "World Bank": 10,
+    "TAICCA": 10,
+    "WEF": 10,
     "PwC": 10,
+    "Bain": 10,
     "資策會 MIC": 4
   }
 }
