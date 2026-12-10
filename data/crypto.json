@@ -1,44 +1,44 @@
 {
-  "fetched_at": "2026-12-09T23:53:23.054487+00:00",
+  "fetched_at": "2026-12-10T10:09:57.493014+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 50538,
-      "market_cap_usd": 1016984372027,
-      "total_volume_usd": 41410709757,
-      "change_24h_pct": 6.96229,
-      "change_7d_pct": -14.7737,
+      "price_usd": 47847,
+      "market_cap_usd": 962830676941,
+      "total_volume_usd": 43395967921,
+      "change_24h_pct": -1.22239,
+      "change_7d_pct": -14.4858,
       "high_24h": 50990,
-      "low_24h": 46850
+      "low_24h": 47512
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1513.0,
-      "market_cap_usd": 184968106719,
-      "total_volume_usd": 14573166727,
-      "change_24h_pct": 5.9136,
-      "change_7d_pct": -8.8433,
+      "price_usd": 1463.14,
+      "market_cap_usd": 178928505533,
+      "total_volume_usd": 13588715129,
+      "change_24h_pct": 1.56483,
+      "change_7d_pct": -6.8184,
       "high_24h": 1538.8,
-      "low_24h": 1403.92
+      "low_24h": 1440.04
     }
   ],
   "global": {
-    "total_market_cap_usd": 1840390879348.4834,
-    "total_volume_usd": 95883896904.91934,
-    "btc_dominance": 55.38946177850204,
-    "eth_dominance": 10.07785791268562,
-    "market_cap_change_24h_pct": 1.564864711350548,
-    "active_cryptocurrencies": 20983
+    "total_market_cap_usd": 1741366641953.264,
+    "total_volume_usd": 93011414438.27885,
+    "btc_dominance": 55.31387123340593,
+    "eth_dominance": 10.27494095807536,
+    "market_cap_change_24h_pct": -2.919505947899508,
+    "active_cryptocurrencies": 20952
   },
   "fear_greed": {
     "value": 5,
     "label": "Extreme Fear",
-    "timestamp": "2026-12-09T00:00:00+00:00"
+    "timestamp": "2026-12-10T00:00:00+00:00"
   }
 }
