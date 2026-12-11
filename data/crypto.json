@@ -1,44 +1,44 @@
 {
-  "fetched_at": "2026-12-10T10:09:57.493014+00:00",
+  "fetched_at": "2026-12-11T02:19:45.176473+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 47847,
-      "market_cap_usd": 962830676941,
-      "total_volume_usd": 43395967921,
-      "change_24h_pct": -1.22239,
-      "change_7d_pct": -14.4858,
-      "high_24h": 50990,
-      "low_24h": 47512
+      "price_usd": 47033,
+      "market_cap_usd": 946605115618,
+      "total_volume_usd": 31460706384,
+      "change_24h_pct": -4.32012,
+      "change_7d_pct": -10.568,
+      "high_24h": 49153,
+      "low_24h": 46759
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1463.14,
-      "market_cap_usd": 178928505533,
-      "total_volume_usd": 13588715129,
-      "change_24h_pct": 1.56483,
-      "change_7d_pct": -6.8184,
-      "high_24h": 1538.8,
-      "low_24h": 1440.04
+      "price_usd": 1453.17,
+      "market_cap_usd": 177726029783,
+      "total_volume_usd": 9137851010,
+      "change_24h_pct": -2.01489,
+      "change_7d_pct": -9.4779,
+      "high_24h": 1490.27,
+      "low_24h": 1440.98
     }
   ],
   "global": {
-    "total_market_cap_usd": 1741366641953.264,
-    "total_volume_usd": 93011414438.27885,
-    "btc_dominance": 55.31387123340593,
-    "eth_dominance": 10.27494095807536,
-    "market_cap_change_24h_pct": -2.919505947899508,
+    "total_market_cap_usd": 1746759050158.3186,
+    "total_volume_usd": 68325419258.405556,
+    "btc_dominance": 54.220834040758824,
+    "eth_dominance": 10.178810179248174,
+    "market_cap_change_24h_pct": -5.389826185110542,
     "active_cryptocurrencies": 20952
   },
   "fear_greed": {
     "value": 5,
     "label": "Extreme Fear",
-    "timestamp": "2026-12-10T00:00:00+00:00"
+    "timestamp": "2026-12-11T00:00:00+00:00"
   }
 }
