@@ -1,17 +1,17 @@
 {
-  "fetched_at": "2026-12-18T15:36:14.993219+00:00",
+  "fetched_at": "2026-12-19T01:01:29.194485+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 44998,
-      "market_cap_usd": 905551805851,
-      "total_volume_usd": 27625923955,
-      "change_24h_pct": -0.58962,
-      "change_7d_pct": -4.1561,
-      "high_24h": 46436,
+      "price_usd": 46216,
+      "market_cap_usd": 930076338733,
+      "total_volume_usd": 28311161878,
+      "change_24h_pct": 2.20831,
+      "change_7d_pct": -1.5887,
+      "high_24h": 46104,
       "low_24h": 43849
     },
     {
@@ -19,26 +19,26 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1471.89,
-      "market_cap_usd": 180033796773,
-      "total_volume_usd": 10880844690,
-      "change_24h_pct": 0.98028,
-      "change_7d_pct": 0.9489,
-      "high_24h": 1500.97,
+      "price_usd": 1542.11,
+      "market_cap_usd": 188622356296,
+      "total_volume_usd": 11835993168,
+      "change_24h_pct": 6.29588,
+      "change_7d_pct": 6.4024,
+      "high_24h": 1530.66,
       "low_24h": 1415.43
     }
   ],
   "global": {
-    "total_market_cap_usd": 1704960875533.1511,
-    "total_volume_usd": 68444461664.15936,
-    "btc_dominance": 53.03649208539522,
-    "eth_dominance": 10.544212468124456,
-    "market_cap_change_24h_pct": -4.2742319733242224,
+    "total_market_cap_usd": 1749303564631.36,
+    "total_volume_usd": 70753962711.48618,
+    "btc_dominance": 53.12916952689353,
+    "eth_dominance": 10.792685412155341,
+    "market_cap_change_24h_pct": 0.0030758321963993613,
     "active_cryptocurrencies": 20737
   },
   "fear_greed": {
-    "value": 10,
+    "value": 12,
     "label": "Extreme Fear",
-    "timestamp": "2026-12-18T00:00:00+00:00"
+    "timestamp": "2026-12-19T00:00:00+00:00"
   }
 }
