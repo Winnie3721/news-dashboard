@@ -1,44 +1,44 @@
 {
-  "fetched_at": "2026-12-25T16:13:52.525357+00:00",
+  "fetched_at": "2026-12-26T02:01:58.140135+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 49380,
-      "market_cap_usd": 993733534784,
-      "total_volume_usd": 34057309623,
-      "change_24h_pct": -0.39465,
-      "change_7d_pct": 10.3986,
+      "price_usd": 49981,
+      "market_cap_usd": 1005836938214,
+      "total_volume_usd": 26505881411,
+      "change_24h_pct": 0.94477,
+      "change_7d_pct": 8.1383,
       "high_24h": 50633,
-      "low_24h": 48182
+      "low_24h": 49167
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1573.02,
-      "market_cap_usd": 192436061709,
-      "total_volume_usd": 10835896055,
-      "change_24h_pct": -0.44701,
-      "change_7d_pct": 7.5063,
+      "price_usd": 1589.73,
+      "market_cap_usd": 194479383361,
+      "total_volume_usd": 8584076166,
+      "change_24h_pct": 1.37202,
+      "change_7d_pct": 3.0753,
       "high_24h": 1622.91,
-      "low_24h": 1528.54
+      "low_24h": 1558.49
     }
   ],
   "global": {
-    "total_market_cap_usd": 1821014025699.7114,
-    "total_volume_usd": 69840748547.08951,
-    "btc_dominance": 54.4502224872054,
-    "eth_dominance": 10.542658755874076,
-    "market_cap_change_24h_pct": -2.89451285515595,
+    "total_market_cap_usd": 1841663661187.762,
+    "total_volume_usd": 58041590259.16093,
+    "btc_dominance": 54.57233031731701,
+    "eth_dominance": 10.553659493476184,
+    "market_cap_change_24h_pct": -1.6718971351719045,
     "active_cryptocurrencies": 20592
   },
   "fear_greed": {
     "value": 15,
     "label": "Extreme Fear",
-    "timestamp": "2026-12-25T00:00:00+00:00"
+    "timestamp": "2026-12-26T00:00:00+00:00"
   }
 }
