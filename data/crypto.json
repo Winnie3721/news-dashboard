@@ -1,44 +1,44 @@
 {
-  "fetched_at": "2027-01-01T17:06:13.772751+00:00",
+  "fetched_at": "2027-01-02T02:26:20.308386+00:00",
   "coins": [
     {
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
       "image": "https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400",
-      "price_usd": 49121,
-      "market_cap_usd": 988539620772,
-      "total_volume_usd": 17111296971,
-      "change_24h_pct": 0.09074,
-      "change_7d_pct": -0.7336,
-      "high_24h": 49645,
-      "low_24h": 48748
+      "price_usd": 47288,
+      "market_cap_usd": 951636290592,
+      "total_volume_usd": 19938065619,
+      "change_24h_pct": -3.99796,
+      "change_7d_pct": -5.4822,
+      "high_24h": 49599,
+      "low_24h": 46495
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
       "image": "https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628",
-      "price_usd": 1615.61,
-      "market_cap_usd": 197678961619,
-      "total_volume_usd": 5864774878,
-      "change_24h_pct": 2.04405,
-      "change_7d_pct": 2.6028,
-      "high_24h": 1624.61,
-      "low_24h": 1577.92
+      "price_usd": 1548.46,
+      "market_cap_usd": 189462638075,
+      "total_volume_usd": 6945969718,
+      "change_24h_pct": -2.68509,
+      "change_7d_pct": -2.5509,
+      "high_24h": 1624.91,
+      "low_24h": 1527.72
     }
   ],
   "global": {
-    "total_market_cap_usd": 1821129996174.9685,
-    "total_volume_usd": 42072602017.59637,
-    "btc_dominance": 54.14663097456,
-    "eth_dominance": 10.828196627450632,
-    "market_cap_change_24h_pct": -3.177635698719974,
+    "total_market_cap_usd": 1767340041189.9543,
+    "total_volume_usd": 46417276148.29037,
+    "btc_dominance": 53.76591126486592,
+    "eth_dominance": 10.712617232432335,
+    "market_cap_change_24h_pct": -5.332352205186401,
     "active_cryptocurrencies": 20481
   },
   "fear_greed": {
-    "value": 19,
+    "value": 12,
     "label": "Extreme Fear",
-    "timestamp": "2027-01-01T00:00:00+00:00"
+    "timestamp": "2027-01-02T00:00:00+00:00"
   }
 }
